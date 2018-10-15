@@ -1,0 +1,23 @@
+# Kibana Setup
+The way we setup Kibana configuration.
+
+## Development Environment
+OS: CentOS 7(x86_64)
+
+## Download Kibana
+* Download on https://www.elastic.co/downloads/kibana
+* Download using wget(when wget package is installed already)
+    > Type 'wget https://<span></span>artifacts.elastic.co/downloads/kibana/kibana-6.4.2-x86_64.rpm' on terminal
+
+## Install Kibana
+Type 'sudo rpm --install kibana-6.4.2-x86_64.rpm' on terminal
+
+## Configuring Kibana settings
+* server.post:
+    > Default: **5601** Kibana is served by a back end server. This setting specifies the port to use.
+* Server.host:
+    > Default: **"localhost"** This setting specifies the host of the back end server.
+* Elasticsearch.url:
+    > Default: **"http://<span></span>localhost:9200"** The URL of the Elasticsearch instance to use for all your queries.  -> modify to our elasticsearch URL that this project used
+
+
