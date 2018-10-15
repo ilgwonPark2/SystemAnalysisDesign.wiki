@@ -6,6 +6,8 @@ There is not a specific dependency for environment setting.
 
 Except for the developing language.
 
+Won't share ID and password since this GitHub repository is a public one.
+
 
 
 ## Supporting methods to use
@@ -75,4 +77,10 @@ https://discovery-news-demo.ng.bluemix.net
 
 
 
-Written by Ilgwon Park
+
+
+
+
+***
+
+### Written by Ilgwon Park
