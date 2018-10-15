@@ -4,7 +4,14 @@
 
 
 
+# Pricing:
 
+Lite(Free)
+– Analyze up to 30,000 NLU items per month
+– Use with any of the features
+– One free custom model
+1 NLU item = 1 group of 10,000 characters x 1 feature
+An NLU item is based on the number of data units enriched and the number of enrichment features applied. A data unit is 10,000 characters or less. For example: extracting Entities and Sentiment from 15,000 characters of text is (2 Data Units * 2 Enrichment Features) = 4 NLU Items.
 
 # Reference: 
 IBM NLP API docs: https://www.ibm.com/watson/developercloud/natural-language-understanding/api/v1/#introduction
