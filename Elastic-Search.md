@@ -7,11 +7,29 @@ about Elastic Search setting
 
 ## 1. Install Elastic Search
 ### previous required
->install java
+>install java (version "1.8.0_45"/ JDK 6 (or above) )
+> java -version
 ### link
 >https://www.elastic.co/kr/downloads/elasticsearch
 
 >https://github.com/elasticsearch/elasticsearch (Github)
+### process
+>1) install elasticsearch
+
+``wget https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-6.4.2.zip``
+
+``wget https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-6.4.2.zip.sha512``
+
+``shasum -a 512 -c elasticsearch-6.4.2.zip.sha512 ``
+
+``unzip elasticsearch-6.4.2.zip``
+
+``cd elasticsearch-6.4.2/ ``
+>2) run elasticsearch
+
+``bin/elasticsearch``
+
+``curl http://localhost:9200/``
 ### issue
 >Download Linux ver for Cent OS
 
