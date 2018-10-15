@@ -15,7 +15,8 @@ Then, I select the Amazon Machine Image with free tier available
 ![image](https://user-images.githubusercontent.com/35253077/46957930-9d44aa80-d0d3-11e8-938b-9bdfe7ded19a.png)
 
 Then, choose the instance type (only 1 cpu and 1gb RAM with free tier. I think this is very little for us)
-![image](https://github.com/ilgwonPark2/SystemAnalysisDesign/projectshttps://user-images.githubusercontent.com/35253077/46958195-35429400-d0d4-11e8-9783-6ff7d2c58513.png)
+![image](https://user-images.githubusercontent.com/35253077/46959691-991a8c00-d0d7-11e8-89bc-6d914eee186d.png)
+
 
 Then, create key pair file(.perm)
 ![image](https://user-images.githubusercontent.com/35253077/46958320-88b4e200-d0d4-11e8-9e0b-fbfc0bcb0b05.png)
