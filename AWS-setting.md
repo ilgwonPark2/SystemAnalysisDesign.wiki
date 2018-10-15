@@ -35,7 +35,7 @@ By using puttygen, translate the perm file into ppk file(private key)
 Then, by using putty(connector) carry out SSH connection
 ![image](https://user-images.githubusercontent.com/35253077/46959544-47720180-d0d7-11e8-9633-b1df3f81df70.png)
 
-![image](https://user-images.githubusercontent.com/35253077/46959285-a71bdd00-d0d6-11e8-9fda-51151a667d04.png)
+
 
 
 
