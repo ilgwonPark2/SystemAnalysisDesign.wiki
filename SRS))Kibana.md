@@ -9,6 +9,7 @@ Kibana version: 6.4.3
 * Download on https://www.elastic.co/downloads/kibana
 * Download using wget(when wget package is installed already)
     > Type `wget https://artifacts.elastic.co/downloads/kibana/kibana-6.4.3-x86_64.rpm` on terminal
+* Download PGP Key `rpm --import https://artifacts.elastic.co/GPG-KEY-elasticsearch`
 
 ## Install Kibana
 Type `sudo rpm --install kibana-6.4.3-x86_64.rpm` on terminal
