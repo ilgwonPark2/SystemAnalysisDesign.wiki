@@ -29,7 +29,7 @@ about Elastic Search setting
 
 ``bin/elasticsearch``
 
-``curl http://localhost:9200/``
+``curl - XGET http://localhost:9200/``
 ### issue
 >Download Linux ver for Cent OS
 
