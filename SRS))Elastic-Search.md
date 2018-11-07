@@ -26,10 +26,17 @@ about Elastic Search setting
 
 ``cd elasticsearch-6.4.2/ ``
 >2) run elasticsearch
+1. start service
+
+``sudo -i service elasticsearch start``
+
+``sudo -i service elasticsearch stop``
+
+2. run/access elasticsearch
 
 ``bin/elasticsearch``
 
-``curl - XGET http://localhost:9200/``
+``curl -XGET http://localhost:9200/``
 ### issue
 >Download Linux ver for Cent OS
 
