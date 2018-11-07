@@ -8,7 +8,7 @@ Kibana version: 6.4.3
 ## Download Kibana
 * Download on https://www.elastic.co/downloads/kibana
 * Download using wget(when wget package is installed already)
-    > Type `wget https://<span></span>artifacts.elastic.co/downloads/kibana/kibana-6.4.3-x86_64.rpm` on terminal
+    > Type `wget https://artifacts.elastic.co/downloads/kibana/kibana-6.4.3-x86_64.rpm` on terminal
 
 ## Install Kibana
 Type `sudo rpm --install kibana-6.4.3-x86_64.rpm` on terminal
