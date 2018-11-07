@@ -16,15 +16,15 @@ about Elastic Search setting
 ### process
 >1) install elasticsearch
 
-``wget https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-6.4.2.zip``
+``wget https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-6.4.3.zip``
 
-``wget https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-6.4.2.zip.sha512``
+``wget https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-6.4.3.zip.sha512``
 
-``shasum -a 512 -c elasticsearch-6.4.2.zip.sha512 ``
+``shasum -a 512 -c elasticsearch-6.4.3.zip.sha512 ``
 
-``unzip elasticsearch-6.4.2.zip``
+``unzip elasticsearch-6.4.3.zip``
 
-``cd elasticsearch-6.4.2/ ``
+``cd elasticsearch-6.4.3/ ``
 >2) run elasticsearch
 1. start service
 
