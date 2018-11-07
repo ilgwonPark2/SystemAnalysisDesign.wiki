@@ -22,4 +22,11 @@ Type `sudo rpm --install kibana-6.4.3-x86_64.rpm` on terminal
 * Elasticsearch.url:
     > Default: **"http://<span></span>localhost:9200"** The URL of the Elasticsearch instance to use for all your queries.  -> modify to our elasticsearch URL that this project used
 
+## Run Kibana
+* Start/stop service
+``sudo -i service kibana start``
+``sudo -i service kibana stop``
+* Run/access Kibana
+`sudo -XGET http://localhost:5601`
+
 
