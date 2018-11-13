@@ -1,7 +1,7 @@
 # Version management on the server
 ## version
 git 2.19.1
-(need to be removed before installation in CDH 5.13 environment)
+(need to remove existing version before installation in CDH 5.13 environment)
 ## remote repository
 * clone of the project will be stored to `cd seoultech`
 * fetch & merge will be carried out by typing `git pull` on the remote repository directory
