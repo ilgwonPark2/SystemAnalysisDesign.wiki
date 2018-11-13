@@ -40,3 +40,6 @@ expected outcome: https://saditmseoultech.slack.com/archives/CDV8LK57C/p15413987
 **Reference:**
 1. How to format your message: https://api.slack.com/docs/message-attachments#attachment_structure
 2. https://api.slack.com
+
+
+Written by ilgwon Park.
