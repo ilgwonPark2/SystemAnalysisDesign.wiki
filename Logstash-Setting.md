@@ -5,7 +5,7 @@ The way we setup Logstash configuration.
 OS: CentOS 6.7(x86_64)
 Kibana version: 6.4.3
 
-## Download Kibana
+## Download logstash
 * Download on https://www.elastic.co/downloads/logstash
 * Download using wget(when wget package is installed already)
     > Type `wget https://artifacts.elastic.co/downloads/logstash/logstash-6.4.3-x86_64.rpm` on terminal
