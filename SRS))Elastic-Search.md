@@ -7,7 +7,7 @@ about Elastic Search setting
 
 ## 1. Install Elastic Search
 ### previous required
->install java (version "1.8.0_45"/ JDK 6 (or above) )
+>install java (version "1.8.0_45"/ JDK 8 (or above) )
 > java -version
 ### link
 >https://www.elastic.co/kr/downloads/elasticsearch
@@ -16,13 +16,13 @@ about Elastic Search setting
 ### process
 >1) install elasticsearch
 
-``wget https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-6.4.3.zip``
+``wget https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-6.4.3.tar.gz``
 
-``wget https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-6.4.3.zip.sha512``
+``wget https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-6.4.3.tar.gz.sha512``
 
-``shasum -a 512 -c elasticsearch-6.4.3.zip.sha512 ``
+``shasum -a 512 -c elasticsearch-6.4.3.tar.gz.sha512 ``
 
-``unzip elasticsearch-6.4.3.zip``
+``tar xvf elasticsearch-6.4.3.tar.gz``
 
 ``cd elasticsearch-6.4.3/ ``
 >2) run elasticsearch
